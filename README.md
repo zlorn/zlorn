@@ -2,10 +2,10 @@
 
 ### Hi there, I'm Zhao Long.
 - Blog: [Zhao Long's Notes](https://zhaolong.me)
-- Email: long.zhao@88.com
-- Company: [Perfect World](https://www.wanmei.com)
+- Email: long.zhao@126.com
 - Job: Unity Engineer
 - Location: Beijing
+<!-- - Company: [Perfect World](https://www.wanmei.com) -->
 
 <!--
 **Zlorn/Zlorn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
